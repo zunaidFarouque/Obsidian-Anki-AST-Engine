@@ -1,5 +1,6 @@
 import { writeFile } from "node:fs/promises";
 import { resolve as nodeResolve } from "node:path";
+import { generateAnkiId } from "../utils/ankiId";
 import { runExclusive } from "../utils/mutexMap";
 import type { VaultAdapter } from "./vaultAdapter";
 
@@ -74,7 +75,7 @@ export function buildInjectionPlan(
 
   return {
     offset: card.injectionOffset,
-    uuid: crypto.randomUUID(),
+    uuid: generateAnkiId(),
   };
 }
 

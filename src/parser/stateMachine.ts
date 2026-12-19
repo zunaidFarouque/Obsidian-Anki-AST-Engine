@@ -7,6 +7,7 @@ import {
 } from "./delimiterCheck";
 import { stripTrailingSectionSeparators } from "./stripTrailingSectionSeparators";
 import { stripTrailingAuthoringNodes } from "../ast/stripAuthoringContent";
+import { ANKI_ID_REGEX } from "../utils/ankiId";
 
 export type ExtractedCard = {
   tag: string;
@@ -24,8 +25,6 @@ export type ExtractOptions = {
   includeParentHeadersAsTags?: boolean;
 };
 
-const ANKI_ID_REGEX =
-  /<!--\s*anki-id:\s*([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\s*-->/i;
 const ANKI_ID_COMMENT_HINT = /<!--[\s\S]*anki-id[\s\S]*-->/i;
 
 export function extractCards(

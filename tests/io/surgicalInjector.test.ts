@@ -44,9 +44,7 @@ describe("surgicalInjector", () => {
     const plan = buildInjectionPlan(card);
     expect(plan).toBeDefined();
     expect(plan?.offset).toBe(42);
-    expect(plan?.uuid).toMatch(
-      /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i,
-    );
+    expect(plan?.uuid).toMatch(/^[0-9a-f]{12}$/);
   });
 
   test("buildInjectionPlan returns undefined when card already has anki-id", () => {

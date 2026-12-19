@@ -1,7 +1,5 @@
 import type { RootContent } from "mdast";
-
-const ANKI_ID_REGEX =
-  /<!--\s*anki-id:\s*([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\s*-->/i;
+import { ANKI_ID_REGEX } from "../utils/ankiId";
 
 function isAnkiIdHtmlNode(node: RootContent): boolean {
   return (

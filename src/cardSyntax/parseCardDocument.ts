@@ -1,5 +1,6 @@
 import type { RootContent, Root } from "mdast";
 import { parseMarkdown } from "../ast/processor";
+import { ANKI_ID_REGEX } from "../utils/ankiId";
 import {
   contentEndOffsetFromNodes,
   stripTrailingAuthoringNodes,
@@ -51,9 +52,6 @@ import {
   type ResolvedCardType,
   type SyncOutcome,
 } from "./types";
-
-const ANKI_ID_REGEX =
-  /<!--\s*anki-id:\s*([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\s*-->/i;
 
 const HASHTAG_STRIP_PATTERN = /#[^\s#,;!.?()[\]{}]+/g;
 
