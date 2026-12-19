@@ -26,6 +26,7 @@ const context = await esbuild.context({
 	bundle: true,
 	loader: {
 		'.svg': 'text',
+		'.md': 'text',
 	},
 	alias: {
 		'obsidian-anki-ast-engine/anki': path.join(

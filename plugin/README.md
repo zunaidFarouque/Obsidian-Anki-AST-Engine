@@ -277,6 +277,8 @@ When Live Preview is enabled in settings, cards in active notes display status b
 * **Jump to next / previous card in note** — Rapid navigation between card headings.
 * **Jump to next card with sync issue** — Jumps directly to warnings or errors in the note.
 * **Open current card in Anki desktop** — Locates and displays the active card in Anki Desktop.
+* **Copy AI authoring guide...** — Opens a picker to copy the Quick or Full AI authoring guide to your clipboard.
+* **Copy AI authoring guide (Quick / Full)** — Copies the short (Basic & Cloze) or full (all card types & custom models) Markdown spec for generating notes with AI.
 
 ---
 

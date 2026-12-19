@@ -424,6 +424,12 @@ Access these anytime via the Command Palette (`Ctrl/Cmd + P`):
 | **Jump to next / previous card in note** | Fast navigation between card headings in long notes. |
 | **Jump to next card with sync issue** | Jumps directly to the next card with a warning or error badge. |
 | **Open current card in Anki desktop** | Locates and displays the active card inside Anki's Card Browser. |
+| **Copy AI authoring guide...** | Opens a picker to copy either the Quick or Full AI authoring guide to your clipboard. |
+| **Copy AI authoring guide (Quick)** | Copies the short, token-light prompt for Basic and Cloze cards ([AI_GUIDE_QUICK.md](Docs/For_AI/AI_GUIDE_QUICK.md)). |
+| **Copy AI authoring guide (Full)** | Copies the complete syntax guide covering all card types and custom models ([AI_GUIDE_FULL.md](Docs/For_AI/AI_GUIDE_FULL.md)). |
+
+> [!TIP]
+> **Creating cards with AI?** Attach [Docs/For_AI/AI_GUIDE_QUICK.md](Docs/For_AI/AI_GUIDE_QUICK.md) (short, Basic & Cloze) or [Docs/For_AI/AI_GUIDE_FULL.md](Docs/For_AI/AI_GUIDE_FULL.md) (all card types & custom models) to your AI chat — or run **Copy AI authoring guide...** from the Command Palette.
 
 ---
 

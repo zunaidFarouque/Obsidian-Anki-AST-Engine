@@ -233,6 +233,36 @@ export default class AnkiAstSyncPlugin extends Plugin {
 		});
 
 		this.addCommand({
+			id: 'copy-ai-guide',
+			name: 'Copy AI authoring guide...',
+			callback: () => {
+				void import('./helpers/aiGuides').then((m) =>
+					m.openAiGuidePicker(this.app),
+				);
+			},
+		});
+
+		this.addCommand({
+			id: 'copy-ai-guide-quick',
+			name: 'Copy AI authoring guide (Quick)',
+			callback: () => {
+				void import('./helpers/aiGuides').then((m) =>
+					m.copyAiGuide('quick'),
+				);
+			},
+		});
+
+		this.addCommand({
+			id: 'copy-ai-guide-full',
+			name: 'Copy AI authoring guide (Full)',
+			callback: () => {
+				void import('./helpers/aiGuides').then((m) =>
+					m.copyAiGuide('full'),
+				);
+			},
+		});
+
+		this.addCommand({
 			id: 'refresh-note-type-map',
 			name: 'Refresh note type cache for preview',
 			callback: () => {
